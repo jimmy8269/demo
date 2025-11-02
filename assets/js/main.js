@@ -1,4 +1,4 @@
-// Shared interactions for ShopKart template
+// Shared interactions for RMG-Electra template
 
 document.addEventListener('DOMContentLoaded', () => {
   setupQuantityControls();

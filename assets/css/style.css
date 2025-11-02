@@ -1,5 +1,5 @@
 :root {
-  --primary-color: #2874f0;
+  --primary-color: #5b2be0;
   --secondary-color: #fb641b;
   --accent-color: #f0f0f0;
   --dark-color: #172337;
@@ -148,7 +148,7 @@ main {
 }
 
 .hero {
-  background: linear-gradient(120deg, #2874f0, #2441e7);
+  background: linear-gradient(120deg, #6236ff, #8f5cff);
   color: var(--light-color);
   padding: 3rem 0;
   border-radius: 0.5rem;
