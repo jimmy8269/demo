@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopKart - Your Trusted Online Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="container header-top">
+        <a href="index.html" class="logo">ShopKart</a>
+        <div class="search-bar">
+          <input type="text" placeholder="Search for products, brands and more" />
+          <button aria-label="Search">Search</button>
+        </div>
+        <nav class="nav-links">
+          <a href="products.html">Products</a>
+          <a href="cart.html">Cart <span class="badge">2</span></a>
+          <div class="dropdown">
+            <a href="orders.html">My Account ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="orders.html">Orders</a></li>
+              <li><a href="#">Wishlist</a></li>
+              <li><a href="#">Rewards</a></li>
+              <li><a href="checkout.html">Gift Cards</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="utility-bar">
+        <div class="container">
+          <div class="utility-links">
+            <a href="#">Top Offers</a>
+            <a href="#">Gadgets</a>
+            <a href="#">Appliances</a>
+            <a href="#">Fashion</a>
+            <a href="#">Travel</a>
+            <a href="#">Beauty & More</a>
+            <a href="#">SuperCoin Zone</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Upgrade your lifestyle with ShopKart</h1>
+          <p>
+            Discover an unmatched selection of top deals across electronics, fashion,
+            home essentials and more. Shop with easy EMI, free returns, and next day
+            delivery in major cities.
+          </p>
+          <button>Explore Today&apos;s Deals</button>
+        </div>
+      </section>
+
+      <section class="featured-categories" style="margin-top: 3rem">
+        <div class="section-title">
+          <h2>Featured Categories</h2>
+          <a href="products.html">See all</a>
+        </div>
+        <div class="category-grid">
+          <div class="category-card">
+            <img src="https://via.placeholder.com/160x160?text=Mobiles" alt="Mobiles" />
+            <h3>Mobiles & Accessories</h3>
+            <p>Latest launches from top brands with exchange offers.</p>
+          </div>
+          <div class="category-card">
+            <img src="https://via.placeholder.com/160x160?text=Laptops" alt="Laptops" />
+            <h3>Laptops & Tablets</h3>
+            <p>Powerful machines for work, gaming and learning.</p>
+          </div>
+          <div class="category-card">
+            <img src="https://via.placeholder.com/160x160?text=TVs" alt="TV" />
+            <h3>TV & Appliances</h3>
+            <p>Smart TVs, refrigerators, washing machines & more.</p>
+          </div>
+          <div class="category-card">
+            <img src="https://via.placeholder.com/160x160?text=Fashion" alt="Fashion" />
+            <h3>Fashion & Lifestyle</h3>
+            <p>Top trends for men, women, and kids with big savings.</p>
+          </div>
+          <div class="category-card">
+            <img src="https://via.placeholder.com/160x160?text=Beauty" alt="Beauty" />
+            <h3>Beauty & Personal Care</h3>
+            <p>Premium products with amazing offers, curated for you.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="popular-products" style="margin-top: 3rem">
+        <div class="section-title">
+          <h2>Popular Picks</h2>
+          <a href="products.html">View all</a>
+        </div>
+        <div class="product-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem">
+          <div class="product-card">
+            <img src="https://via.placeholder.com/200x200?text=Phone" alt="Phone" />
+            <h3>Galaxy S23 Ultra</h3>
+            <p>256 GB | 12 GB RAM | 200 MP Camera</p>
+            <div class="price">₹1,09,999 <span class="discount">10% off</span></div>
+          </div>
+          <div class="product-card">
+            <img src="https://via.placeholder.com/200x200?text=Laptop" alt="Laptop" />
+            <h3>Lenovo Legion 5 Pro</h3>
+            <p>Ryzen 7 | RTX 3070 | 16" 165Hz Display</p>
+            <div class="price">₹1,39,999 <span class="discount">15% off</span></div>
+          </div>
+          <div class="product-card">
+            <img src="https://via.placeholder.com/200x200?text=Headphones" alt="Headphones" />
+            <h3>Sony WH-1000XM5</h3>
+            <p>Industry leading noise cancelling headphones</p>
+            <div class="price">₹29,999 <span class="discount">12% off</span></div>
+          </div>
+          <div class="product-card">
+            <img src="https://via.placeholder.com/200x200?text=Watch" alt="Watch" />
+            <h3>Apple Watch Series 9</h3>
+            <p>Advanced health tracking with crash detection</p>
+            <div class="price">₹44,999 <span class="discount">8% off</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="promotions" style="margin-top: 3rem">
+        <div class="section-title">
+          <h2>Handpicked for You</h2>
+        </div>
+        <div class="promo-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem">
+          <div class="promo-card">
+            <h3>Bank Offers</h3>
+            <p>Up to ₹1,250 instant discount on select cards.</p>
+            <a href="checkout.html" style="color: var(--secondary-color)">Know more →</a>
+          </div>
+          <div class="promo-card">
+            <h3>Super Savers</h3>
+            <p>Daily deals on top brands across categories.</p>
+            <a href="products.html" style="color: var(--secondary-color)">Shop now →</a>
+          </div>
+          <div class="promo-card">
+            <h3>EMI Store</h3>
+            <p>Zero interest EMI on electronics & appliances.</p>
+            <a href="checkout.html" style="color: var(--secondary-color)">Explore plans →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div class="footer-column">
+          <h4>About</h4>
+          <ul>
+            <li>Contact Us</li>
+            <li>About Us</li>
+            <li>Careers</li>
+            <li>Corporate Information</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Help</h4>
+          <ul>
+            <li>Payments</li>
+            <li>Shipping</li>
+            <li>Cancellation & Returns</li>
+            <li>FAQ</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Consumer Policy</h4>
+          <ul>
+            <li>Return Policy</li>
+            <li>Terms Of Use</li>
+            <li>Security</li>
+            <li>Privacy</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Mail Us</h4>
+          <ul>
+            <li>ShopKart Internet Private Limited,</li>
+            <li>Buildings Alyssa, Begonia &</li>
+            <li>Clove Embassy Tech Village,</li>
+            <li>Bengaluru, 560103, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container" style="margin-top: 2rem; text-align: center; font-size: 0.85rem">
+        © 2024 ShopKart. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>

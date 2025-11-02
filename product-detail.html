@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopKart - Product Detail</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="container header-top">
+        <a href="index.html" class="logo">ShopKart</a>
+        <div class="search-bar">
+          <input type="text" placeholder="Search for products, brands and more" />
+          <button aria-label="Search">Search</button>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html">Cart <span class="badge">2</span></a>
+          <div class="dropdown">
+            <a href="orders.html">My Account ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="orders.html">Orders</a></li>
+              <li><a href="#">Wishlist</a></li>
+              <li><a href="#">Rewards</a></li>
+              <li><a href="checkout.html">Gift Cards</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="margin-top: 1.5rem">
+      <div class="breadcrumbs">Home / Electronics / Mobiles / Galaxy S23 Ultra</div>
+
+      <section class="product-detail">
+        <div class="product-gallery">
+          <img src="https://via.placeholder.com/480x480?text=Phone" alt="Phone" />
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem">
+            <img src="https://via.placeholder.com/140x140?text=Angle+1" alt="Angle 1" />
+            <img src="https://via.placeholder.com/140x140?text=Angle+2" alt="Angle 2" />
+            <img src="https://via.placeholder.com/140x140?text=Angle+3" alt="Angle 3" />
+          </div>
+        </div>
+
+        <div class="product-meta">
+          <div>
+            <h1>Samsung Galaxy S23 Ultra 5G (Phantom Black, 256 GB)</h1>
+            <div style="display: flex; gap: 1rem; align-items: center; margin-top: 0.5rem">
+              <div class="rating"><span>4.8 ★</span> 12,345 Ratings & 1,234 Reviews</div>
+              <span style="color: var(--muted-color); font-size: 0.9rem">Assured Quality</span>
+            </div>
+          </div>
+
+          <div class="price-block">
+            <div style="font-size: 1.8rem; font-weight: 600">₹1,09,999</div>
+            <div class="mrp">₹1,24,999</div>
+            <div class="discount">12% off</div>
+          </div>
+
+          <ul class="highlight-list">
+            <li>12 GB RAM | 256 GB ROM</li>
+            <li>17.27 cm (6.8 inch) Quad HD+ Display</li>
+            <li>200MP + 12MP + 10MP + 10MP | 12MP Front Camera</li>
+            <li>5000 mAh Battery with Super Fast Charging</li>
+            <li>Snapdragon 8 Gen 2 Processor</li>
+            <li>1 Year Manufacturer Warranty for Device</li>
+          </ul>
+
+          <div class="delivery">
+            <span style="font-weight: 500">Delivery</span>
+            <div style="margin-top: 0.75rem">
+              <input type="text" placeholder="Enter Delivery Pincode" />
+              <p style="margin-top: 0.5rem; font-size: 0.85rem; color: var(--muted-color)">
+                Please enter your PIN code for estimated delivery dates.
+              </p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 1rem">
+            <button class="btn btn-primary">Add to Cart</button>
+            <button class="btn btn-outline">Buy Now</button>
+          </div>
+
+          <div>
+            <h3 style="font-size: 1.3rem">Product Description</h3>
+            <p style="margin-top: 0.75rem; color: var(--muted-color)">
+              Experience unmatched performance with the latest Snapdragon 8 Gen 2 processor,
+              an immersive 120Hz Quad HD+ display, and pro-grade camera system boasting a 200MP
+              sensor. The Galaxy S23 Ultra redefines what a flagship phone can do.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div class="footer-column">
+          <h4>About</h4>
+          <ul>
+            <li>Contact Us</li>
+            <li>About Us</li>
+            <li>Careers</li>
+            <li>Corporate Information</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Help</h4>
+          <ul>
+            <li>Payments</li>
+            <li>Shipping</li>
+            <li>Cancellation & Returns</li>
+            <li>FAQ</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Consumer Policy</h4>
+          <ul>
+            <li>Return Policy</li>
+            <li>Terms Of Use</li>
+            <li>Security</li>
+            <li>Privacy</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Mail Us</h4>
+          <ul>
+            <li>ShopKart Internet Private Limited,</li>
+            <li>Buildings Alyssa, Begonia &</li>
+            <li>Clove Embassy Tech Village,</li>
+            <li>Bengaluru, 560103, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container" style="margin-top: 2rem; text-align: center; font-size: 0.85rem">
+        © 2024 ShopKart. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>

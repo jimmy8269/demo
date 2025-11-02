@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopKart - My Orders</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="container header-top">
+        <a href="index.html" class="logo">ShopKart</a>
+        <div class="search-bar">
+          <input type="text" placeholder="Search for products, brands and more" />
+          <button aria-label="Search">Search</button>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html">Cart <span class="badge">2</span></a>
+          <div class="dropdown">
+            <a href="orders.html" style="border-bottom: 2px solid var(--light-color); padding-bottom: 0.25rem"
+              >My Account ▾</a
+            >
+            <ul class="dropdown-menu">
+              <li><a href="orders.html">Orders</a></li>
+              <li><a href="#">Wishlist</a></li>
+              <li><a href="#">Rewards</a></li>
+              <li><a href="checkout.html">Gift Cards</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="margin-top: 1.5rem">
+      <section class="orders-page">
+        <h1 style="font-size: 1.5rem; margin-bottom: 1.5rem">My Orders</h1>
+        <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem">
+          <input type="text" placeholder="Search your orders" style="flex: 1; padding: 0.65rem" />
+          <select style="padding: 0.65rem">
+            <option>Last 6 months</option>
+            <option>2023</option>
+            <option>2022</option>
+            <option>Older</option>
+          </select>
+        </div>
+
+        <div style="display: grid; gap: 1.5rem">
+          <article class="order-card">
+            <img src="https://via.placeholder.com/120x120?text=Laptop" alt="Laptop" />
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: flex-start">
+                <div>
+                  <h3>Apple MacBook Air M2 (Silver, 512 GB)</h3>
+                  <p style="color: var(--muted-color); margin-top: 0.25rem">
+                    Order ID: OD123456789123 | Placed on 02 Apr 2024
+                  </p>
+                </div>
+                <div style="text-align: right">
+                  <strong>₹1,29,900</strong>
+                  <p style="color: var(--muted-color); font-size: 0.85rem">Paid via Credit Card</p>
+                </div>
+              </div>
+              <div class="order-status">
+                <span>●</span>
+                <span>Delivered on 05 Apr 2024</span>
+              </div>
+              <div class="order-actions">
+                <button class="btn btn-outline">View Details</button>
+                <button class="btn btn-primary">Buy Again</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-card">
+            <img src="https://via.placeholder.com/120x120?text=Phone" alt="Phone" />
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: flex-start">
+                <div>
+                  <h3>Samsung Galaxy S23 Ultra (Phantom Black, 256 GB)</h3>
+                  <p style="color: var(--muted-color); margin-top: 0.25rem">
+                    Order ID: OD987654321456 | Placed on 28 Mar 2024
+                  </p>
+                </div>
+                <div style="text-align: right">
+                  <strong>₹1,09,999</strong>
+                  <p style="color: var(--muted-color); font-size: 0.85rem">Paid via UPI</p>
+                </div>
+              </div>
+              <div class="order-status" style="color: var(--warning-color)">
+                <span>●</span>
+                <span>Arriving by 10 Apr 2024</span>
+              </div>
+              <div class="order-actions">
+                <button class="btn btn-outline">Track Order</button>
+                <button class="btn btn-primary">Need Help?</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="order-card">
+            <img src="https://via.placeholder.com/120x120?text=Watch" alt="Watch" />
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: flex-start">
+                <div>
+                  <h3>Apple Watch Series 9 (GPS + Cellular)</h3>
+                  <p style="color: var(--muted-color); margin-top: 0.25rem">
+                    Order ID: OD555666777888 | Placed on 14 Mar 2024
+                  </p>
+                </div>
+                <div style="text-align: right">
+                  <strong>₹44,999</strong>
+                  <p style="color: var(--muted-color); font-size: 0.85rem">Paid via Net Banking</p>
+                </div>
+              </div>
+              <div class="order-status" style="color: var(--success-color)">
+                <span>●</span>
+                <span>Delivered on 18 Mar 2024</span>
+              </div>
+              <div class="order-actions">
+                <button class="btn btn-outline">Review Product</button>
+                <button class="btn btn-primary">Buy Again</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-grid">
+        <div class="footer-column">
+          <h4>About</h4>
+          <ul>
+            <li>Contact Us</li>
+            <li>About Us</li>
+            <li>Careers</li>
+            <li>Corporate Information</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Help</h4>
+          <ul>
+            <li>Payments</li>
+            <li>Shipping</li>
+            <li>Cancellation & Returns</li>
+            <li>FAQ</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Consumer Policy</h4>
+          <ul>
+            <li>Return Policy</li>
+            <li>Terms Of Use</li>
+            <li>Security</li>
+            <li>Privacy</li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Mail Us</h4>
+          <ul>
+            <li>ShopKart Internet Private Limited,</li>
+            <li>Buildings Alyssa, Begonia &</li>
+            <li>Clove Embassy Tech Village,</li>
+            <li>Bengaluru, 560103, India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container" style="margin-top: 2rem; text-align: center; font-size: 0.85rem">
+        © 2024 ShopKart. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
