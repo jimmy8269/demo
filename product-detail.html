@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samsung Galaxy S23 Ultra 5G - Flipkart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+        body { font-family: 'Roboto', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="bg-blue-600 text-white">
+            <div class="container mx-auto px-4 py-2 flex flex-wrap justify-between items-center text-sm">
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="hover:underline">Download App</a>
+                    <span class="hidden md:inline">|</span>
+                    <a href="#" class="hidden md:inline hover:underline">Sell on Flipkart</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#" class="hover:underline">Customer Care</a>
+                    <a href="#" class="hover:underline">Track Order</a>
+                    <a href="login.html" class="hover:underline">Login</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                <a href="index.html" class="flex items-center">
+                    <div class="text-2xl font-bold text-blue-600">Flipkart</div>
+                    <div class="ml-2 text-xs text-gray-500 italic hidden sm:block">Explore <span class="text-yellow-500">Plus</span></div>
+                </a>
+                
+                <div class="flex-1 max-w-2xl order-3 md:order-2 w-full md:w-auto">
+                    <div class="relative">
+                        <input type="text" placeholder="Search for products, brands and more" 
+                               class="w-full px-4 py-2 pr-10 border border-gray-300 rounded-sm focus:outline-none focus:border-blue-500">
+                        <button class="absolute right-3 top-1/2 transform -translate-y-1/2">
+                            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="flex items-center space-x-6 order-2 md:order-3">
+                    <a href="cart.html" class="flex items-center hover:text-blue-600">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                        </svg>
+                        <span class="ml-2 hidden lg:inline">Cart</span>
+                    </a>
+                    <a href="orders.html" class="hidden md:flex items-center hover:text-blue-600">
+                        <span>My Orders</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="container mx-auto px-4 py-4">
+        <nav class="text-sm text-gray-600">
+            <a href="index.html" class="hover:text-blue-600">Home</a>
+            <span class="mx-2">/</span>
+            <a href="products.html" class="hover:text-blue-600">Electronics</a>
+            <span class="mx-2">/</span>
+            <a href="products.html" class="hover:text-blue-600">Mobiles</a>
+            <span class="mx-2">/</span>
+            <span class="text-gray-900">Samsung Galaxy S23 Ultra 5G</span>
+        </nav>
+    </div>
+
+    <!-- Product Detail -->
+    <div class="container mx-auto px-4 pb-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Left: Images -->
+            <div class="bg-white rounded-lg p-6 sticky top-24 h-fit">
+                <!-- Main Image -->
+                <div class="aspect-square bg-gray-100 rounded-lg mb-4 flex items-center justify-center">
+                    <div class="w-64 h-64 bg-gray-300 rounded"></div>
+                </div>
+                
+                <!-- Thumbnail Images -->
+                <div class="grid grid-cols-4 gap-2">
+                    <button class="aspect-square bg-gray-100 rounded border-2 border-blue-600 flex items-center justify-center">
+                        <div class="w-16 h-16 bg-gray-300 rounded"></div>
+                    </button>
+                    <button class="aspect-square bg-gray-100 rounded border-2 border-transparent hover:border-gray-300 flex items-center justify-center">
+                        <div class="w-16 h-16 bg-gray-300 rounded"></div>
+                    </button>
+                    <button class="aspect-square bg-gray-100 rounded border-2 border-transparent hover:border-gray-300 flex items-center justify-center">
+                        <div class="w-16 h-16 bg-gray-300 rounded"></div>
+                    </button>
+                    <button class="aspect-square bg-gray-100 rounded border-2 border-transparent hover:border-gray-300 flex items-center justify-center">
+                        <div class="w-16 h-16 bg-gray-300 rounded"></div>
+                    </button>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="grid grid-cols-2 gap-4 mt-6">
+                    <a href="cart.html" class="bg-yellow-500 hover:bg-yellow-600 text-white font-semibold py-3 rounded-sm text-center transition">
+                        ADD TO CART
+                    </a>
+                    <a href="payment.html" class="bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 rounded-sm text-center transition">
+                        BUY NOW
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right: Details -->
+            <div class="space-y-6">
+                <!-- Product Info -->
+                <div class="bg-white rounded-lg p-6">
+                    <h1 class="text-2xl font-semibold mb-3">Samsung Galaxy S23 Ultra 5G (Green, 256GB) (12GB RAM)</h1>
+                    
+                    <!-- Rating -->
+                    <div class="flex items-center mb-4">
+                        <div class="flex items-center bg-green-600 text-white px-2 py-1 rounded text-sm">
+                            <span>4.5</span>
+                            <svg class="w-3 h-3 ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                            </svg>
+                        </div>
+                        <span class="ml-2 text-gray-600">12,345 Ratings & 1,234 Reviews</span>
+                    </div>
+
+                    <!-- Price -->
+                    <div class="mb-4">
+                        <div class="flex items-center space-x-3 mb-2">
+                            <span class="text-3xl font-bold">₹89,999</span>
+                            <span class="text-xl text-gray-500 line-through">₹1,24,999</span>
+                            <span class="text-green-600 font-semibold text-lg">28% off</span>
+                        </div>
+                        <p class="text-sm text-gray-600">+ ₹49 Secured Packaging Fee</p>
+                    </div>
+
+                    <!-- Available Offers -->
+                    <div class="border-t pt-4">
+                        <h3 class="font-semibold mb-3">Available offers</h3>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-green-600 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"></path>
+                                    <path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z" clip-rule="evenodd"></path>
+                                </svg>
+                                <p><span class="font-semibold">Bank Offer</span> 10% off on HDFC Bank Credit Card, up to ₹1,500</p>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-green-600 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"></path>
+                                    <path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z" clip-rule="evenodd"></path>
+                                </svg>
+                                <p><span class="font-semibold">Bank Offer</span> 5% Cashback on Flipkart Axis Bank Card</p>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-green-600 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z"></path>
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.511-1.31c-.563-.649-1.413-1.076-2.354-1.253V5z" clip-rule="evenodd"></path>
+                                </svg>
+                                <p><span class="font-semibold">Special Price</span> Get extra 5% off (price inclusive of cashback/coupon)</p>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-5 h-5 text-green-600 mr-2 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 0l-2 2a1 1 0 101.414 1.414L8 10.414l1.293 1.293a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <p><span class="font-semibold">No Cost EMI</span> on orders above ₹3000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Color Selection -->
+                <div class="bg-white rounded-lg p-6">
+                    <h3 class="font-semibold mb-3">Select Color</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <button class="px-6 py-2 border-2 border-blue-600 rounded-full font-medium">Green</button>
+                        <button class="px-6 py-2 border-2 border-gray-300 rounded-full hover:border-gray-400">Black</button>
+                        <button class="px-6 py-2 border-2 border-gray-300 rounded-full hover:border-gray-400">Cream</button>
+                        <button class="px-6 py-2 border-2 border-gray-300 rounded-full hover:border-gray-400">Lavender</button>
+                    </div>
+                </div>
+
+                <!-- Storage Selection -->
+                <div class="bg-white rounded-lg p-6">
+                    <h3 class="font-semibold mb-3">Select Storage</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <button class="px-6 py-2 border-2 border-gray-300 rounded-full hover:border-gray-400">128GB</button>
+                        <button class="px-6 py-2 border-2 border-blue-600 rounded-full font-medium">256GB</button>
+                        <button class="px-6 py-2 border-2 border-gray-300 rounded-full hover:border-gray-400">512GB</button>
+                    </div>
+                </div>
+
+                <!-- Specifications -->
+                <div class="bg-white rounded-lg p-6">
+                    <h3 class="font-semibold text-lg mb-4">Specifications</h3>
+                    <div class="space-y-4">
+                        <div class="grid grid-cols-3 gap-4 text-sm">
+                            <span class="text-gray-600">Brand</span>
+                            <span class="col-span-2 font-medium">Samsung</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Model Name</span>
+                            <span class="col-span-2 font-medium">Galaxy S23 Ultra 5G</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Operating System</span>
+                            <span class="col-span-2 font-medium">Android 13</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Cellular Technology</span>
+                            <span class="col-span-2 font-medium">5G</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Memory Storage</span>
+                            <span class="col-span-2 font-medium">256 GB</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">RAM</span>
+                            <span class="col-span-2 font-medium">12 GB</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Screen Size</span>
+                            <span class="col-span-2 font-medium">6.8 inches</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Resolution</span>
+                            <span class="col-span-2 font-medium">3088 x 1440 pixels</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Rear Camera</span>
+                            <span class="col-span-2 font-medium">200MP + 12MP + 10MP + 10MP</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Front Camera</span>
+                            <span class="col-span-2 font-medium">12MP</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Battery Capacity</span>
+                            <span class="col-span-2 font-medium">5000 mAh</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 text-sm border-t pt-4">
+                            <span class="text-gray-600">Processor</span>
+                            <span class="col-span-2 font-medium">Snapdragon 8 Gen 2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Description -->
+                <div class="bg-white rounded-lg p-6">
+                    <h3 class="font-semibold text-lg mb-4">Product Description</h3>
+                    <div class="text-sm text-gray-700 space-y-3">
+                        <p>The Samsung Galaxy S23 Ultra 5G redefines smartphone excellence with its cutting-edge technology and premium design. Featuring a stunning 6.8-inch Dynamic AMOLED 2X display with a 120Hz refresh rate, every interaction feels smooth and responsive.</p>
+                        <p>Capture life's moments in unprecedented detail with the revolutionary 200MP main camera, complemented by advanced telephoto and ultra-wide lenses. The powerful Snapdragon 8 Gen 2 processor ensures lightning-fast performance for all your multitasking needs.</p>
+                        <p>With 12GB of RAM and 256GB of storage, you'll have plenty of space for all your apps, photos, and videos. The 5000mAh battery keeps you powered throughout the day, while 45W fast charging gets you back to full power quickly.</p>
+                        <p>The integrated S Pen offers precision and creativity at your fingertips, making it perfect for note-taking, drawing, and navigation. Experience the future of mobile technology with the Galaxy S23 Ultra 5G.</p>
+                    </div>
+                </div>
+
+                <!-- Ratings & Reviews -->
+                <div class="bg-white rounded-lg p-6">
+                    <h3 class="font-semibold text-lg mb-4">Ratings & Reviews</h3>
+                    
+                    <!-- Rating Summary -->
+                    <div class="flex items-start gap-8 mb-6 pb-6 border-b">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold mb-2">4.5</div>
+                            <div class="flex items-center justify-center mb-1">
+                                <svg class="w-4 h-4 text-yellow-400 fill-current" viewBox="0 0 20 20">
+                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                </svg>
+                            </div>
+                            <p class="text-sm text-gray-600">12,345 Ratings</p>
+                        </div>
+                        <div class="flex-1">
+                            <div class="space-y-2">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-sm w-8">5★</span>
+                                    <div class="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-green-600" style="width: 70%"></div>
+                                    </div>
+                                    <span class="text-sm text-gray-600 w-12">8,642</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-sm w-8">4★</span>
+                                    <div class="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-green-600" style="width: 20%"></div>
+                                    </div>
+                                    <span class="text-sm text-gray-600 w-12">2,469</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-sm w-8">3★</span>
+                                    <div class="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-yellow-500" style="width: 6%"></div>
+                                    </div>
+                                    <span class="text-sm text-gray-600 w-12">741</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-sm w-8">2★</span>
+                                    <div class="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-orange-500" style="width: 3%"></div>
+                                    </div>
+                                    <span class="text-sm text-gray-600 w-12">370</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-sm w-8">1★</span>
+                                    <div class="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-red-600" style="width: 1%"></div>
+                                    </div>
+                                    <span class="text-sm text-gray-600 w-12">123</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Individual Reviews -->
+                    <div class="space-y-6">
+                        <div class="border-b pb-6">
+                            <div class="flex items-center mb-2">
+                                <div class="flex items-center bg-green-600 text-white px-2 py-1 rounded text-xs">
+                                    <span>5</span>
+                                    <svg class="w-3 h-3 ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                    </svg>
+                                </div>
+                                <span class="ml-3 font-semibold">Excellent phone!</span>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2">Amazing camera quality and battery life. The S Pen is a game changer. Highly recommended!</p>
+                            <div class="flex items-center text-xs text-gray-500">
+                                <span>Rajesh Kumar</span>
+                                <span class="mx-2">•</span>
+                                <span>15 days ago</span>
+                            </div>
+                        </div>
+
+                        <div class="border-b pb-6">
+                            <div class="flex items-center mb-2">
+                                <div class="flex items-center bg-green-600 text-white px-2 py-1 rounded text-xs">
+                                    <span>4</span>
+                                    <svg class="w-3 h-3 ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                    </svg>
+                                </div>
+                                <span class="ml-3 font-semibold">Great performance</span>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2">Very fast and smooth. Display is gorgeous. Only downside is it's a bit heavy.</p>
+                            <div class="flex items-center text-xs text-gray-500">
+                                <span>Priya Sharma</span>
+                                <span class="mx-2">•</span>
+                                <span>1 month ago</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex items-center mb-2">
+                                <div class="flex items-center bg-green-600 text-white px-2 py-1 rounded text-xs">
+                                    <span>5</span>
+                                    <svg class="w-3 h-3 ml-1" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path>
+                                    </svg>
+                                </div>
+                                <span class="ml-3 font-semibold">Best flagship phone</span>
+                            </div>
+                            <p class="text-sm text-gray-700 mb-2">Worth every penny. Camera is outstanding, especially in low light. Battery easily lasts a full day.</p>
+                            <div class="flex items-center text-xs text-gray-500">
+                                <span>Amit Patel</span>
+                                <span class="mx-2">•</span>
+                                <span>2 months ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 mt-12">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-white font-semibold mb-4">ABOUT</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">HELP</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Payments</a></li>
+                        <li><a href="#" class="hover:text-white">Shipping</a></li>
+                        <li><a href="#" class="hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">POLICY</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Return Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms Of Use</a></li>
+                        <li><a href="#" class="hover:text-white">Privacy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">SOCIAL</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white">Facebook</a></li>
+                        <li><a href="#" class="hover:text-white">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-sm text-center">
+                <p>&copy; 2007-2025 Flipkart.com</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
